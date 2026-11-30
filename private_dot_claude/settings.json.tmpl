@@ -64,6 +64,9 @@
     "cloudflare@cloudflare": true,
     "ponytail@ponytail": true,
     "rust-analyzer-lsp@claude-plugins-official": true
+{{- if eq .chezmoi.hostname "hetzner-deevs" }},
+    "whitecircle-events@whitecircle": true
+{{- end }}
   },
   "extraKnownMarketplaces": {
     "cloudflare": {
@@ -78,6 +81,14 @@
         "repo": "DietrichGebert/ponytail"
       }
     }
+{{- if eq .chezmoi.hostname "hetzner-deevs" }},
+    "whitecircle": {
+      "source": {
+        "source": "github",
+        "repo": "whitecircle/tool-whitecircle-plugin"
+      }
+    }
+{{- end }}
   },
   "alwaysThinkingEnabled": true,
   "effortLevel": "high",
