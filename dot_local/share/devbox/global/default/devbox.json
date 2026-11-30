@@ -161,10 +161,11 @@
       "version":   "latest",
       "platforms": ["aarch64-darwin", "x86_64-darwin"]
     },
-    "restic":    "latest",
-    "xray":      "latest",
-    "miniupnpc": "latest",
-    "sing-box":  "latest"
+    "restic":      "latest",
+    "xray":        "latest",
+    "miniupnpc":   "latest",
+    "sing-box":    "latest",
+    "cloudflared": "latest"
   },
   "shell": {
     "init_hook": ["echo 'Welcome to devbox!' > /dev/null"],
