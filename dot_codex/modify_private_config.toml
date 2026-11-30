@@ -10,7 +10,7 @@
       command asks for approval. Fixing it needs root, so run Codex unsandboxed there. */ -}}
 {{- $data = set $data "sandbox_mode" (ternary "danger-full-access" "workspace-write" (eq .chezmoi.hostname "seine-river")) -}}
 {{- $data = set $data "web_search" "live" -}}
-{{- $data = set $data "model" "gpt-6.1-sol" -}}
+{{- $data = set $data "model" "gpt-6.2-sol" -}}
 {{- $data = set $data "personality" "pragmatic" -}}
 {{- $data = set $data "model_reasoning_effort" "high" -}}
 {{- $data = set $data "tool_output_token_limit" 25000 -}}
