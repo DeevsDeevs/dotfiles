@@ -24,19 +24,13 @@
   "ctrl-s i" "mod.open:agent-images"
   "ctrl-s t" "mod.open:agent-tower"
   "ctrl-s /" "agent-tower.search"
-  "ctrl-s s" "agent-tower.view-list"
-  "ctrl-s o" "agent-tower.view-board"
-  "ctrl-s g" "agent-tower.view-timeline"
-  "ctrl-s r" "agent-tower.view-radar"
-  "ctrl-s v" "agent-tower.view-watchlist"
   "ctrl-s a" "agent-tower.area-next"
-  "ctrl-s m" "agent-tower.view-shape"
 -}}
 {{- range $i := list 1 2 3 4 5 6 7 8 9 -}}
 {{-   $_ := set $chords (printf "ctrl-s %d" $i) (printf "tab.select:%d" $i) -}}
 {{- end -}}
 {{- /* Shifted forms only matched on macOS US layouts; the literal symbols match everywhere. */ -}}
-{{- $obsolete := list "ctrl-s shift-7" "ctrl-s shift-'" "ctrl-s shift-5" -}}
+{{- $obsolete := list "ctrl-s shift-7" "ctrl-s shift-'" "ctrl-s shift-5" "ctrl-s s" "ctrl-s o" "ctrl-s g" "ctrl-s r" "ctrl-s v" "ctrl-s m" -}}
 {{- $global := get $config "global" | default dict -}}
 {{- $missing := false -}}
 {{- range $k, $v := $chords -}}
