@@ -131,11 +131,11 @@ _devbox_raise_nofile_limit() {
 }
 
 _devbox_with_github_token() {
-  local token cfg="$NIX_CONFIG"
+  local token cfg="$NIX_CONFIG" nl=$'\n'
 
   if [[ "$cfg" != *github.com=* ]] && command -v gh > /dev/null; then
     token="$(gh auth token -h github.com 2>/dev/null)" || token=""
-    [[ -n "$token" ]] && cfg="${cfg:+$cfg$'\n'}access-tokens = github.com=$token"
+    [[ -n "$token" ]] && cfg="${cfg:+$cfg$nl}access-tokens = github.com=$token"
   fi
 
   if [[ -n "$cfg" ]]; then
@@ -228,12 +228,16 @@ _dbupdate_flake_ref() {
   _devbox_raise_nofile_limit
 
   echo "↻ Refreshing flake metadata for ${flake_ref}"
-  _devbox_with_github_token nix flake metadata "$flake_ref" --refresh > /dev/null || return
+  _devbox_with_github_token nix --extra-experimental-features 'nix-command flakes' flake metadata "$flake_ref" --refresh > /dev/null || return
 
   backup="$(_devbox_snapshot_create)" || return
 
   echo "↻ Re-adding flake package ${pkg}"
-  _devbox_with_github_token devbox global rm "$pkg" && _devbox_with_github_token devbox global add "$pkg"
+  # rm+add drops per-package options (platforms) and reorders devbox.json; keep the original
+  # devbox.json and only the refreshed lock, which is keyed by package name.
+  _devbox_with_github_token devbox global rm "$pkg" \
+    && _devbox_with_github_token devbox global add "$pkg" \
+    && cp "$backup/devbox.json" "$(devbox global path)/devbox.json"
   exit_code=$?
   if [[ "$exit_code" -eq 0 ]]; then
     _devbox_snapshot_cleanup "$backup"
