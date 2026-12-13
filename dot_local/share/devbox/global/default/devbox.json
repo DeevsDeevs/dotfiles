@@ -143,7 +143,9 @@
     "sshpass":                       "latest",
     "cava":                          "latest",
     "nodejs":                        "latest",
-    "path:./flakes/pi#pi":           "",
+    "github:numtide/llm-agents.nix#pi": {
+      "platforms": ["x86_64-linux", "aarch64-linux", "aarch64-darwin"]
+    },
     "syncthing":                     "latest",
     "github:numtide/llm-agents.nix#agent-browser": {
       "platforms": ["x86_64-linux", "aarch64-linux", "x86_64-darwin", "aarch64-darwin"]

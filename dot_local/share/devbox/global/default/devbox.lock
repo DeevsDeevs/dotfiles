@@ -943,20 +943,24 @@
       "resolved": "github:NixOS/nixpkgs/d357a2b54f0b6dc4aeb4e993190a52cf151b6f24?lastModified=1793494649"
     },
     "github:numtide/llm-agents.nix#agent-browser": {
-      "last_modified": "2026-11-02T05:50:48Z",
-      "resolved": "github:numtide/llm-agents.nix/49ba6e0dafaaf270d341ec693deafb8632d24385?lastModified=1793598648#agent-browser"
+      "last_modified": "2026-12-13T08:39:12Z",
+      "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#agent-browser"
     },
     "github:numtide/llm-agents.nix#antigravity-cli": {
-      "last_modified": "2026-11-19T13:34:16Z",
-      "resolved": "github:numtide/llm-agents.nix/60037f203e5f2dd1f318318c93e78a9a5e42646a?lastModified=1795095256#antigravity-cli"
+      "last_modified": "2026-12-13T08:39:12Z",
+      "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#antigravity-cli"
+    },
+    "github:numtide/llm-agents.nix#pi": {
+      "last_modified": "2026-12-13T08:39:12Z",
+      "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#pi"
     },
     "github:sadjow/claude-code-nix": {
-      "last_modified": "2026-10-31T02:01:53Z",
-      "resolved": "github:sadjow/claude-code-nix/b89e273e45ef0ea122e3410f55dd7a102e71f453?lastModified=1793412113"
+      "last_modified": "2026-12-11T20:01:29Z",
+      "resolved": "github:sadjow/claude-code-nix/7039c3c613906767af5b0cefcb6509451ee4d3f4?lastModified=1797019289&narHash=sha256-0mSgWK7rosatQQUz%2BOcnRHe6BK6%2B%2FgGQeSYIIYCSoXk%3D"
     },
     "github:sadjow/codex-cli-nix": {
-      "last_modified": "2026-10-29T20:11:36Z",
-      "resolved": "github:sadjow/codex-cli-nix/f9eefb1b70318cf8f4a5925d1fd5ceb2dddb0f51?lastModified=1793304696"
+      "last_modified": "2026-12-12T22:10:30Z",
+      "resolved": "github:sadjow/codex-cli-nix/2aadf8ecacf5d60864ecb51301eb860927db2158?lastModified=1797113430&narHash=sha256-4A4gYoQ28LCG5UmQxbjg780Qn0cQNBSVyQv%2FA4ndows%3D"
     },
     "google-chrome@latest": {
       "last_modified": "2026-10-29T23:18:20Z",
@@ -1820,7 +1824,7 @@
     },
     "nodejs@latest": {
       "last_modified": "2026-10-30T07:30:20Z",
-      "plugin_version": "0.0.5",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/885ba4d038f10c3d17d7a92e8c3cc185b99c9158#nodejs_26",
       "source": "devbox-search",
       "version": "26.13.0",
@@ -1956,9 +1960,6 @@
     },
     "path:./flakes/hex#hex": {
       "resolved": "path:/Users/deevs/.local/share/devbox/global/default/flakes/hex#hex"
-    },
-    "path:./flakes/pi#pi": {
-      "resolved": "path:/Users/deevs/.local/share/devbox/global/default/flakes/pi#pi"
     },
     "path:./flakes/spotifast#spotifast-app": {
       "resolved": "path:/Users/deevs/.local/share/devbox/global/default/flakes/spotifast#spotifast-app"
