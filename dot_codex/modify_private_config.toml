@@ -9,6 +9,10 @@
       Codex's bubblewrap sandbox fails ("bwrap: loopback: Failed RTM_NEWADDR") and every
       command asks for approval. Fixing it needs root, so run Codex unsandboxed there. */ -}}
 {{- $data = set $data "sandbox_mode" (ternary "danger-full-access" "workspace-write" (eq .chezmoi.hostname "seine-river")) -}}
+{{- /* Like Claude's auto mode: a reviewer agent answers approval requests instead of the person
+      (`codex --approve-for-me` per session). It needs an interactive approval policy. */ -}}
+{{- $data = set $data "approval_policy" "on-request" -}}
+{{- $data = set $data "approvals_reviewer" "auto_review" -}}
 {{- $data = set $data "web_search" "live" -}}
 {{- $data = set $data "model" "gpt-6.2-sol" -}}
 {{- $data = set $data "personality" "pragmatic" -}}
