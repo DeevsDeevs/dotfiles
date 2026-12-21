@@ -1,4 +1,13 @@
 {
+  "tower": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "f=\"$HOME/.agents/skills/tower/refresh.mjs\"; if [ -n \"$HC_TERMINAL_SOCKET\" ] && [ -f \"$f\" ] && node \"$f\" prompt agy 2>/dev/null; then exit 0; fi; printf '%s\\n' '{}'",
+        "timeout": 3
+      }
+    ]
+  },
   "chains": {
     "SessionStart": [
       {
