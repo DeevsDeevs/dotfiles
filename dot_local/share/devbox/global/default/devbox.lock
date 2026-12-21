@@ -947,20 +947,20 @@
       "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#agent-browser"
     },
     "github:numtide/llm-agents.nix#antigravity-cli": {
-      "last_modified": "2026-12-13T08:39:12Z",
-      "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#antigravity-cli"
+      "last_modified": "2026-12-21T21:45:43Z",
+      "resolved": "github:numtide/llm-agents.nix/f740d716ab38d02dad1859acb6651581acf1b861?lastModified=1797889543&narHash=sha256-6ftYdHFzzwbOXtFf%2BW6SkzoKixMfJo7%2BReRvgvuC1Ao%3D#antigravity-cli"
     },
     "github:numtide/llm-agents.nix#pi": {
       "last_modified": "2026-12-13T08:39:12Z",
       "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#pi"
     },
     "github:sadjow/claude-code-nix": {
-      "last_modified": "2026-12-11T20:01:29Z",
-      "resolved": "github:sadjow/claude-code-nix/7039c3c613906767af5b0cefcb6509451ee4d3f4?lastModified=1797019289&narHash=sha256-0mSgWK7rosatQQUz%2BOcnRHe6BK6%2B%2FgGQeSYIIYCSoXk%3D"
+      "last_modified": "2026-12-21T20:01:14Z",
+      "resolved": "github:sadjow/claude-code-nix/1654b9fecfa837b7162cb2c0508f84a1e083d713?lastModified=1797883274&narHash=sha256-zyKVYlg3hJOzX5dzAQBgWzvKiNU0YKl1K%2BX7jyFxONQ%3D"
     },
     "github:sadjow/codex-cli-nix": {
-      "last_modified": "2026-12-12T22:10:30Z",
-      "resolved": "github:sadjow/codex-cli-nix/2aadf8ecacf5d60864ecb51301eb860927db2158?lastModified=1797113430&narHash=sha256-4A4gYoQ28LCG5UmQxbjg780Qn0cQNBSVyQv%2FA4ndows%3D"
+      "last_modified": "2026-12-18T00:22:30Z",
+      "resolved": "github:sadjow/codex-cli-nix/dbc8583e9c36485ce9ffed56653649f141db68d3?lastModified=1797553350&narHash=sha256-zse2D%2BkbeIkct%2FHmN3JmO23p%2BxRlrJycw3l4lcgrayQ%3D"
     },
     "google-chrome@latest": {
       "last_modified": "2026-10-29T23:18:20Z",
