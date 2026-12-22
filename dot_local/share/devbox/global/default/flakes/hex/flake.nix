@@ -10,10 +10,10 @@
       in {
         hex = pkgs.stdenvNoCC.mkDerivation rec {
           pname = "hex";
-          version = "3.0.0";
+          version = "3.9.1";
           src = pkgs.fetchurl {
             url = "https://github.com/anomalyco/hex/releases/download/v${version}/Hex-${version}-macos-arm64.zip";
-            sha256 = "90914fb168aee382e42f142994ae4a037b7851807cdf97430f16a413a1daa2d8";
+            sha256 = "5ff121c1438710d85830904ccf0c7100b607acbdca07272166e6235ff250e277";
           };
           nativeBuildInputs = [ pkgs.unzip ];
           sourceRoot = ".";

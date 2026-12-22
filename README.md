@@ -52,7 +52,7 @@ both architecture checksums together. Run `devbox global install` followed by
 ### Hex Dictation (Apple Silicon)
 
 [`flakes/hex`](dot_local/share/devbox/global/default/flakes/hex/flake.nix) installs
-the checksum-pinned, signed Hex 3.0.0 macOS app and `hex` CLI through Devbox;
+the checksum-pinned, signed Hex 3.9.1 macOS app and `hex` CLI through Devbox;
 upstream's Nix flake currently only packages Linux. It requires macOS 15+.
 `dbup` does not advance this pin: update its version and checksum together.
 
