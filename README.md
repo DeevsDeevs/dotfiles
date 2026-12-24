@@ -36,7 +36,7 @@ dbadd-linux package-name # Add Linux-only package
 ### Spotifast Release Pin
 
 Spotifast uses [`flakes/spotifast`](dot_local/share/devbox/global/default/flakes/spotifast/flake.nix)
-to install the checksum-pinned official macOS 0.15.0 release; upstream's Nix
+to install the checksum-pinned official macOS 0.18.0 release; upstream's Nix
 source build currently fails to link on Apple Silicon. `dbup` does not advance
 this pin: update its version and checksum together, or restore
 `github:crmne/spotifast#spotifast-app` once the upstream build is fixed.

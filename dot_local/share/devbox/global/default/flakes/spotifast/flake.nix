@@ -10,10 +10,10 @@
       in {
         spotifast-app = pkgs.stdenvNoCC.mkDerivation rec {
           pname = "spotifast";
-          version = "0.15.0";
+          version = "0.18.0";
           src = pkgs.fetchurl {
             url = "https://github.com/crmne/spotifast/releases/download/v${version}/spotifast-v${version}-macos-universal.dmg";
-            sha256 = "7ee148690c4db87004bc1db3874021494d125a85a0c9be8a1f1efac6cefe8de1";
+            sha256 = "4b4709516c6fe826c96a4d38fd5518a15eae8956882a72b976c3215caf1d9123";
           };
           nativeBuildInputs = [ pkgs._7zz ];
           unpackPhase = ''
