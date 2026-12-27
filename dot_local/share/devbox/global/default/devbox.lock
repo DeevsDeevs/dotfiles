@@ -931,8 +931,8 @@
       "resolved": "git+ssh://git@github.com/DeevsDeevs/dumbgram-tui.git?ref=main&rev=9916e095c9efcdf62d459d2cc66597a955e2c76c#dumbgram_tui"
     },
     "github:DeevsDeevs/pup-cli-nix": {
-      "last_modified": "2026-11-30T08:00:43Z",
-      "resolved": "github:DeevsDeevs/pup-cli-nix/a013db0dba0fdb439d9bda6bf85064167de74de2?lastModified=1796025643"
+      "last_modified": "2026-12-26T22:57:42Z",
+      "resolved": "github:DeevsDeevs/pup-cli-nix/308a484bc66e83511f72e9006884fdd6b95ce3ae?lastModified=1798325862"
     },
     "github:NixOS/nixpkgs/8b60db6f7ec6f65ff97b809219e112d3b1bdacb3#yabai": {
       "last_modified": "1970-01-01T00:00:00Z",
