@@ -947,20 +947,20 @@
       "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#agent-browser"
     },
     "github:numtide/llm-agents.nix#antigravity-cli": {
-      "last_modified": "2026-12-21T21:45:43Z",
-      "resolved": "github:numtide/llm-agents.nix/f740d716ab38d02dad1859acb6651581acf1b861?lastModified=1797889543&narHash=sha256-6ftYdHFzzwbOXtFf%2BW6SkzoKixMfJo7%2BReRvgvuC1Ao%3D#antigravity-cli"
+      "last_modified": "2026-12-29T21:34:02Z",
+      "resolved": "github:numtide/llm-agents.nix/cbd339b987dfe005cc385a7d38a4d002b4a95433?lastModified=1798580042&narHash=sha256-rhwb%2B1Pg66e9mwq5Tif8jg%2BAFfj3B5CHPNWGaPVdeUw%3D#antigravity-cli"
     },
     "github:numtide/llm-agents.nix#pi": {
-      "last_modified": "2026-12-13T08:39:12Z",
-      "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#pi"
+      "last_modified": "2026-12-29T21:34:02Z",
+      "resolved": "github:numtide/llm-agents.nix/cbd339b987dfe005cc385a7d38a4d002b4a95433?lastModified=1798580042&narHash=sha256-rhwb%2B1Pg66e9mwq5Tif8jg%2BAFfj3B5CHPNWGaPVdeUw%3D#pi"
     },
     "github:sadjow/claude-code-nix": {
-      "last_modified": "2026-12-21T20:01:14Z",
-      "resolved": "github:sadjow/claude-code-nix/1654b9fecfa837b7162cb2c0508f84a1e083d713?lastModified=1797883274&narHash=sha256-zyKVYlg3hJOzX5dzAQBgWzvKiNU0YKl1K%2BX7jyFxONQ%3D"
+      "last_modified": "2026-12-26T11:42:15Z",
+      "resolved": "github:sadjow/claude-code-nix/5b23ed7550e2d6bcb9eeac9d982f8a31a76b715c?lastModified=1798285335&narHash=sha256-sYEvGaoYXOkIWXI56mvU9YxWVBmesPka77itgmaxVgI%3D"
     },
     "github:sadjow/codex-cli-nix": {
-      "last_modified": "2026-12-18T00:22:30Z",
-      "resolved": "github:sadjow/codex-cli-nix/dbc8583e9c36485ce9ffed56653649f141db68d3?lastModified=1797553350&narHash=sha256-zse2D%2BkbeIkct%2FHmN3JmO23p%2BxRlrJycw3l4lcgrayQ%3D"
+      "last_modified": "2026-12-26T11:42:11Z",
+      "resolved": "github:sadjow/codex-cli-nix/9f61f738b8bcfff31adc98688ed7a5bc61288afe?lastModified=1798285331&narHash=sha256-7BLCrtGm2Pl2CkjhadJaiKNC1uut7%2BgR3EhM4NMafcQ%3D"
     },
     "google-chrome@latest": {
       "last_modified": "2026-10-29T23:18:20Z",
