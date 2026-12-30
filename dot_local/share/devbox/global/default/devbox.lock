@@ -947,8 +947,8 @@
       "resolved": "github:numtide/llm-agents.nix/74eb504725e496cc94f6b8d9092ec09bda4a009e?lastModified=1797151152&narHash=sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc%3D#agent-browser"
     },
     "github:numtide/llm-agents.nix#antigravity-cli": {
-      "last_modified": "2026-12-29T21:34:02Z",
-      "resolved": "github:numtide/llm-agents.nix/cbd339b987dfe005cc385a7d38a4d002b4a95433?lastModified=1798580042&narHash=sha256-rhwb%2B1Pg66e9mwq5Tif8jg%2BAFfj3B5CHPNWGaPVdeUw%3D#antigravity-cli"
+      "last_modified": "2026-12-30T18:02:26Z",
+      "resolved": "github:numtide/llm-agents.nix/873088aa4ae78ca132876d505c7d249900b2eabb?lastModified=1798653746&narHash=sha256-K4Tc3QEIvVzcYcONvT5n8zAA%2F1eSN7i2LY8hxSo78b8%3D#antigravity-cli"
     },
     "github:numtide/llm-agents.nix#pi": {
       "last_modified": "2026-12-29T21:34:02Z",
